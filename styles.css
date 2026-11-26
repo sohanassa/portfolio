@@ -130,7 +130,7 @@
     .education-item .grade { color: var(--ink) !important; font-weight: 600; }
 
     .projects { background: var(--coral); }
-    .projects-grid { display: grid; grid-template-columns: minmax(0, 760px); justify-content: center; background: transparent; border: 0; }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; justify-content: center; background: var(--ink); border: 1px solid var(--ink); }
     .project-card { min-width: 0; min-height: 390px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); text-align: center; transition: transform .25s ease, background .25s ease; }
     .project-card:nth-child(2) { background: var(--lime); }
     .project-card:nth-child(3) { background: var(--blue); }
@@ -889,7 +889,7 @@ section h2::before { content: '↘'; display: block; margin-bottom: 18px; color:
 .organization, .institution { color: var(--coral) !important; font-family: 'DM Mono', monospace; font-size: .72rem !important; text-transform: uppercase; }
 .date, .details { color: var(--muted) !important; font-family: 'DM Mono', monospace; font-size: .7rem !important; }
 .projects { background: var(--coral); }
-.projects-grid { grid-template-columns: minmax(0,760px); justify-content: center; background: transparent; border: 0; }
+.projects-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1px; justify-content: center; background: var(--ink); border: 1px solid var(--ink); }
 .project-card { min-width: 0; min-height: 390px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); text-align: center; }
 .project-card:nth-child(2) { background: var(--green); }
 .project-card:nth-child(3) { background: var(--blue); }
